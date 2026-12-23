@@ -1,4 +1,4 @@
-# trtt-blogger-publishing-automation
+# TRTT Blogger Publishing Automation
 
 **TRTT Voyage · Original Project Workspace**
 
